@@ -1,0 +1,2 @@
+allow_attempts,allow_successes,allow_failures,deny_attempts,deny_eperm,deny_other_results,deny_marker_creations
+10,10,0,10,10,0,0

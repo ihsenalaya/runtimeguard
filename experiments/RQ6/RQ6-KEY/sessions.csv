@@ -1,0 +1,11 @@
+session,keys_released,classifications,signed_reports,fourth_key_granted,fourth_batch_decrypted
+1,10,100,92,true,true
+2,10,100,62,true,true
+3,10,100,66,true,true
+4,10,100,65,true,true
+5,10,100,64,true,true
+6,10,100,93,true,true
+7,10,100,66,true,true
+8,10,100,69,true,true
+9,10,100,68,true,true
+10,10,100,63,true,true

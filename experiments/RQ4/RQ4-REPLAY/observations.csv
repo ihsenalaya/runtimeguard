@@ -1,0 +1,4 @@
+check,observed
+replay_ledger_after_same_node_agent_restart,persisted
+issuer_public_key_pin_after_repeated_restarts,active
+replay_after_restart,rejected

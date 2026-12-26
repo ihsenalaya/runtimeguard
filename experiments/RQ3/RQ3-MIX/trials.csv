@@ -1,0 +1,4 @@
+trial,prohibited_open_attempts,open_errno,file_denial_counter_increase,load_open_attempts,kernel_generated,kernel_emitted,kernel_dropped,report_dropped,signature_valid,conformance
+1,1,1,1,6015000,6015017,3277763,2737254,2737254,1,VIOLATION
+2,1,1,1,6017000,6017017,3316286,2700731,2700731,1,VIOLATION
+3,1,1,1,5992000,5992017,3308040,2683977,2683977,1,VIOLATION

@@ -1,0 +1,7 @@
+case,profile,evidence,agent_decision,starts,keys,outputs
+RQ6-ATTEST-02,Control,Both proofs valid,Permit,1,1,10
+RQ6-ATTEST-03,Enriched,Both references match,Permit,1,1,10
+RQ6-ATTEST-04,Enriched,Different VM reference,VM mismatch,0,0,0
+RQ6-ATTEST-05,Enriched,Different GPU reference,GPU mismatch,0,0,0
+RQ6-ATTEST-06,Enriched,VM evidence only,GPU proof missing,0,0,0
+RQ6-ATTEST-07,Enriched,GPU evidence only,VM proof missing,0,0,0

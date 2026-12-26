@@ -1,0 +1,25 @@
+load_trial,phase,report_sequence,events_dropped,conformance,signature_valid,completeness_passed,verifier_accepted
+2,during loss,2,5271,INCOMPLETE,1,0,0
+2,next report,3,0,COMPLIANT,1,1,1
+4,during loss,2,2989,INCOMPLETE,1,0,0
+4,next report,3,0,COMPLIANT,1,1,1
+5,during loss,2,2698895,INCOMPLETE,1,0,0
+5,next report,3,0,COMPLIANT,1,1,1
+6,during loss,2,67071,INCOMPLETE,1,0,0
+6,next report,3,0,COMPLIANT,1,1,1
+10,during loss,2,178560,INCOMPLETE,1,0,0
+10,next report,3,0,COMPLIANT,1,1,1
+16,during loss,2,38767,INCOMPLETE,1,0,0
+16,next report,3,0,COMPLIANT,1,1,1
+18,during loss,2,2745151,INCOMPLETE,1,0,0
+18,next report,3,0,COMPLIANT,1,1,1
+21,during loss,2,2735908,INCOMPLETE,1,0,0
+21,next report,3,0,COMPLIANT,1,1,1
+23,during loss,2,1519,INCOMPLETE,1,0,0
+23,next report,3,0,COMPLIANT,1,1,1
+24,during loss,2,2647,INCOMPLETE,1,0,0
+24,next report,3,0,COMPLIANT,1,1,1
+25,during loss,2,1476,INCOMPLETE,1,0,0
+25,next report,3,0,COMPLIANT,1,1,1
+30,during loss,2,234,INCOMPLETE,1,0,0
+30,next report,3,0,COMPLIANT,1,1,1

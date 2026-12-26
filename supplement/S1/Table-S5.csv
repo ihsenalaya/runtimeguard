@@ -1,0 +1,6 @@
+endpoint,pairs,mean_without_verification_ms,mean_with_verification_ms,mean_paired_difference_ms,ci95_lower_ms,ci95_upper_ms
+Classification per document,300,24.031,24.079,0.047,-0.490,0.668
+Key release per batch,30,1254.785,2209.122,954.337,907.811,1001.964
+Completion per batch,30,3457.874,4944.536,1486.662,980.555,2019.536
+Key unwrap and decryption,30,0.921,0.930,0.009,-0.004,0.021
+Batch consumption,30,241.356,241.842,0.487,-4.892,6.701

@@ -1,0 +1,11 @@
+violation_session,batch,observed_key_granted,would_grant_without_compliance_requirement,keys_released_during_reassessment
+1,4,false,true,0
+2,4,false,true,0
+3,4,false,true,0
+4,4,false,true,0
+5,4,false,true,0
+6,4,false,true,0
+7,4,false,true,0
+8,4,false,true,0
+9,4,false,true,0
+10,4,false,true,0

@@ -1,0 +1,7 @@
+series,configuration,updates_per_s,deployments,pod_instances,accepted_updates,activations_by_180s,additional_confirmations_in_followup,activations_by_190s,no_matching_confirmation,updates_with_signed_report,attempted_opens,successful_opens,eperm,pods_with_success_every_second,confirmed_by_180s_pct,eperm_pct
+E9-R1,U0,0,3,150,0,0,0,0,0,0,5399518,5399518,0,150,,0.000000
+E9-R1,P50,0.1,3,150,54,54,0,54,0,50,5399496,5384496,15000,135,100.000000,0.277804
+E9-R1,U1,1,3,150,540,527,13,540,0,517,5399499,5136088,263411,70,97.592593,4.878434
+E9-R1,U10,10,3,150,5400,774,83,857,4543,53,5399466,706141,4693325,0,14.333333,86.922022
+CPU-V2,U10,10,3,150,5400,5378,22,5400,0,891,5399492,5320426,79066,150,99.592593,1.464323
+CPU-FIX3,U10,10,3,150,5400,5391,9,5400,0,946,5399505,5397517,1988,150,99.833333,0.036818

@@ -1,0 +1,5 @@
+campaign,first_rejected_version,observed_recovery_version,transition_ms,start_s,end_s,first_overlapping_second,last_overlapping_second,eperm_in_overlapping_bins
+C,191,192,23.774498,258.031209523,258.054984021,258,258,2
+C,290,292,21.204748,268.068306872,268.08951162,268,268,2
+C,591,592,23.220609,298.100957814,298.124178423,298,298,2
+C,690,693,376.144549,307.743325949,308.119470498,307,308,38

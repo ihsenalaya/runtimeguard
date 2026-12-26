@@ -1,0 +1,7 @@
+experiment,measure,unit,observations,estimate,ci95_lower,ci95_upper,interval_method
+RQ6-ATTR,Successful responses,requests,4,4,,,
+RQ6-ATTR,Report checks passed,checks,17,17,,,
+RQ6-ATTR,Attributed GPU device accesses,accesses per report,1,18,,,
+RQ6-OBS,Mean time with observation and reporting,s,30,1.736,,,
+RQ6-OBS,Mean time without observation and reporting,s,30,1.735,,,
+RQ6-OBS,Mean difference with minus without observation,ms,60,0.9,-109,111,Welch

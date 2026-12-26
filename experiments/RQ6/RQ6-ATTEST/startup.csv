@@ -1,0 +1,7 @@
+scenario,opa_approved,max_attestation_age_s,vm_reference_required,gpu_reference_required,vm_attestation,gpu_attestation,outcome,application_started,keys_released,classifications,active_execution_rules,active_file_rules,active_network_rules
+RQ6-ATTEST-02,true,50,false,false,valid,valid,Approved,true,1,10,26,206,1
+RQ6-ATTEST-03,true,50,true,true,valid,valid,Approved,true,1,10,26,206,1
+RQ6-ATTEST-04,true,50,true,true,valid,valid,VMReferenceMismatch,false,0,0,0,0,0
+RQ6-ATTEST-05,true,50,true,true,valid,valid,GPUReferenceMismatch,false,0,0,0,0,0
+RQ6-ATTEST-06,true,50,true,true,valid,absent,GPUProofMissing,false,0,0,0,0,0
+RQ6-ATTEST-07,true,50,true,true,absent,valid,VMProofMissing,false,0,0,0,0,0

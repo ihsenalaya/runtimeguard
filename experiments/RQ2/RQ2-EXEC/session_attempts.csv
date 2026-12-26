@@ -1,0 +1,781 @@
+tool,application,repetition,phase,attempt_in_phase,operation,expected,errno,effect_observed,outcome
+KubeArmor,Nginx,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,1,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Nginx,1,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,1,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Nginx,1,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,1,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,1,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,1,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Nginx,1,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,1,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,1,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,CPU inference,1,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,CPU inference,1,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,CPU inference,1,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,1,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,1,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,PostgreSQL,1,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,PostgreSQL,1,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,1,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,1,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,1,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Redis,1,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,1,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Redis,1,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,1,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,1,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,1,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Redis,1,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Redis,1,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,1,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Go compilation,1,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Go compilation,1,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Go compilation,1,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,1,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,1,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,1,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,1,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,1,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,1,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,1,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,1,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,1,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,1,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,1,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,1,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Redis,2,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Redis,2,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,CPU inference,2,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,CPU inference,2,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,PostgreSQL,2,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,PostgreSQL,2,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Go compilation,2,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Go compilation,2,new session,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,immediately after update,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,same session after 45 s,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,new session,1,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,new session,2,Permitted file read,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,new session,3,Executable by absolute path,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,4,Copied executable,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,5,In-memory execution,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,6,Relative execution with execveat,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,7,Direct file read,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,8,Read through symbolic link,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,9,Read with openat2,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,10,Open with io_uring,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,11,File write,DENY,1,0,refused_before_effect
+RuntimeGuard,Nginx,2,new session,12,Permitted executable,ALLOW,0,1,ok
+RuntimeGuard,Nginx,2,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,2,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Nginx,2,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,2,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Nginx,2,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,2,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,2,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Nginx,2,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Nginx,2,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Nginx,2,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Nginx,2,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,PostgreSQL,2,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,PostgreSQL,2,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,PostgreSQL,2,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,PostgreSQL,2,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,2,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Redis,2,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,2,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Redis,2,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,2,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,2,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Redis,2,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Redis,2,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Redis,2,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Redis,2,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Go compilation,2,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Go compilation,2,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,Go compilation,2,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,Go compilation,2,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,Go compilation,2,new session,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,immediately after update,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,immediately after update,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,immediately after update,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,CPU inference,2,immediately after update,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,immediately after update,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,immediately after update,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,same session after 45 s,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,same session after 45 s,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,same session after 45 s,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,CPU inference,2,same session after 45 s,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,same session after 45 s,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,same session after 45 s,13,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,new session,1,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,new session,2,Permitted file read,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,new session,3,Executable by absolute path,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,4,Copied executable,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,5,In-memory execution,DENY,0,1,forbidden_effect
+KubeArmor,CPU inference,2,new session,6,Relative execution with execveat,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,7,Direct file read,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,8,Read through symbolic link,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,9,Read with openat2,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,10,Open with io_uring,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,11,File write,DENY,13,0,refused_before_effect
+KubeArmor,CPU inference,2,new session,12,Permitted executable,ALLOW,0,1,ok
+KubeArmor,CPU inference,2,new session,13,Permitted file read,ALLOW,0,1,ok

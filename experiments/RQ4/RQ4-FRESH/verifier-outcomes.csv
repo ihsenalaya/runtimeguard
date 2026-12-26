@@ -1,0 +1,3 @@
+authorization_currency_check,authorization_limit_s,live_state,frozen_report_age_s,report_valid,authorized_and_compliant
+enabled,15,revoked,96,0,0
+disabled,,revoked,95,1,1

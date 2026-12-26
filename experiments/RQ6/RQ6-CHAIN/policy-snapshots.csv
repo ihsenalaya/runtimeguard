@@ -1,0 +1,7 @@
+scenario,snapshot,stage,policy_generation
+RQ6-ATTEST-03,1,First read,2
+RQ6-ATTEST-03,2,Second read,2
+RQ6-ATTEST-03,3,Selection,2
+RQ6-ATTEST-03,4,Admission,2
+RQ6-ATTEST-03,5,Final sample,2
+RQ6-ATTEST-03,6,Withdrawal,2

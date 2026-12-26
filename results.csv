@@ -1,0 +1,52 @@
+experiment,pages,section_or_display,measure,reported_result
+RQ1-ACT,12,Figure 3,Policy activation before execution,"Activation preceded execution in 406/406 starts. For 271 starts at concurrency 50, median 135.7 ms and p95 530.2 ms. The intermediate timestamp records the agent reply."
+RQ1-NET,12,8.1,TCP operations across 271 starts,"135,500 prohibited calls returned EPERM and 135,500 permitted connections reached the receiver."
+RQ1-INVALID,12,8.1,Invalid or missing authorization,The OCI hook prevented execution in 10/10 trials.
+RQ1-LAT,12–13,8.1,Paired startup time differences,"The mean differences at 1, 10 and 50 concurrent starts were 0.371, 1.085 and 1.576 s across 610 starts."
+RQ2-CORPUS,13,8.2,Policy catalog coverage,"The three operation classes covered 5/5 KubeArmor templates, 11/14 Tetragon use cases and 21/25 Falco rules."
+RQ2-FIX,13,8.2,Fixed rule,10/10 allowed executions succeeded and 10/10 prohibited executions returned EPERM.
+RQ2-MAP,13,8.2,Policy map,10/10 allowed executions succeeded and 10/10 prohibited executions returned EPERM.
+RQ2-E2E,13,Table 6,"Execution, file access and connections",30/30 authorized operations succeeded and 30/30 unauthorized operations returned EPERM.
+RQ2-EXEC,13,8.2,Enforcement across execution sessions,RuntimeGuard blocked 270/270 prohibited attempts and KubeArmor blocked 240/270. Each permitted 120/120 controls.
+RQ2-MIX,13,8.2,Mixed permissions in 200 policies,"5,486 authorized operations succeeded and 4,514 prohibited operations returned EPERM."
+RQ2-UPDATE,13–14,Figure 4,Concurrent policy updates,"At 10 updates/s, A, B and C confirmed 595, 558 and 590 of 600 activations. Of 6,000 opens per campaign, 37, 142 and 44 were denied. In C, the two seconds overlapping the longest transition accounted for 26 and 12 denials."
+RQ2-CGROUP,14,8.2,Container restarts and ephemeral additions,Activation preceded execution in 40/40 trials. All 160 prohibited reads were denied and all 80 permitted reads succeeded.
+RQ2-APP,14,8.2,Five application workloads,All five completed without denials across approximately 1.82 million mediated operations.
+RQ2-DENY,14,8.2,Prohibited effects across five applications,RuntimeGuard prevented 65/65 prohibited effects.
+RQ3-LOAD,14,Figure 5,Event counts under load,"All 30 trials reconciled generated events with emissions and losses. Losses occurred in all 12 trials at or above 200,000 events/s."
+RQ3-REC,14,8.3,Recovery after event loss,The verifier rejected 12 incomplete reports and accepted the next loss-free report in each trial.
+RQ3-MIX,14,8.3,Violations with event loss,All three reports retained the violation classification.
+RQ3-MON,14–15,8.3,Monitor liveness,After 60 s the verifier rejected the stale report. It accepted the new report after recovery.
+RQ4-REV,15,8.4,Revocation detection,"Median detection time fell from 5,299.9 ms with 10 s polling to 33.6 ms with watch."
+RQ4-WINDOW,15,8.4,Residual acceptance,"At the request, 12/24 ages exceeded 15 s in continuous time. The inclusive integer-second check classified 11/24 as expired. For the other 13, median time remaining was 2.67 s."
+RQ4-POSTREV,15,8.4,Access after revocation,Across 30 Pods none of the 300 connection attempts following the first refusal succeeded.
+RQ4-FRESH,15,8.4,Authorization age,The default verifier rejected the frozen report. With the age check disabled it accepted the same report.
+RQ4-UID,15,8.4,Workload identity,In 10/10 recreations the previous policy did not bind to the new cgroup.
+RQ4-RECREATE,15,8.4,First prohibited read after recreation,RuntimeGuard and Tetragon each blocked 20/20 first reads across the two placements.
+RQ4-INTEGRITY,15,Table 7,Policy integrity,The node accepted 5/5 valid policies and rejected 5/5 altered policies. The recorded execution map was empty after the first rejection.
+RQ4-REPLAY,15,8.4,Replay after restart,The ledger persisted and rejected a replay after restart on the same node. The public-key pin remained active. Qualitative observations only.
+RQ4-MOD,15,Table 7,Policy and authorization changes,The node rejected all additional rules and audit changes. All ten hash mismatches were detected while access persisted. Revocation blocked all ten connections.
+RQ5-SCALE,16,8.5,Submit to Ready latency,"Mean of deployment means at 1, 10, 50 and 100 Pods was 3.00, 3.25, 10.17 and 24.42 s. At 100 Pods, 285/300 had Ready times. In the additional 50-Pod series, 249/250 policies activated within 180 s. The four complete deployments averaged 10.75 s."
+RQ5-CONC,16,8.5,Submission concurrency,"Ready latency medians at concurrency 1, 10 and 25 were 6.69, 9.97 and 10.89 s. The respective p99 values were 13.35, 18.98 and 18.73 s."
+RQ5-CAP,11,7.3,Testbed capacity control with 500 decisions,Design only. The capacity control requested 500 decisions.
+RQ5-COVER,16,8.5,Concurrent execution and report coverage,"591 reports covered 500 instances. Of these, 481 had an authorized and compliant report and 19 recorded earlier violations."
+RQ5-LOAD,16–17,8.5,Sustained load,"The initial 48 deployments covered 16 configurations. At 200 Pods, all 600 instances completed a read each second. At 50 Pods and 10 updates/s, confirmations by 180 s were 774/5,400 in E9-R1, 5,378/5,400 in CPU-V2 and 5,391/5,400 in CPU-FIX3. The two follow-up series each covered six deployments."
+RQ5-EXEC,16,8.5,CPU cost per execution,Mean CPU overhead was 36.865 µs per execution with the original streams and 24.729 µs with inherited streams. The two 0.448 µs component estimates for the original streams each have a 95% interval spanning zero.
+RQ5-FILE,16,8.5,CPU cost per file open,Mean paired overhead was 2.57 µs with a 95% confidence interval of 2.04 to 3.08 µs.
+RQ5-NET,16,8.5,CPU cost per connection attempt,"Mean paired CPU overhead was 8.95 µs per local TCP connection attempt (95% CI 7.83 to 10.04 µs). All 300,000 attempts returned a refusal."
+RQ5-PAR,16,Figure 6,Throughput with Pod tracking,"At concurrency eight, throughput with eight CPUs was 3.45 times that with two CPUs."
+RQ5-LSM,16,8.5,BPF-LSM enforcement cost,"Relative to L0, L3 added 11.31 µs per execution, 4.02 µs per file open and 12.31 µs per local TCP connection attempt. None of the 600,000 network attempts established a connection."
+RQ5-FULL,16,8.5,Full-system throughput,Throughput fell by 4.1% on average across five applications.
+RQ5-COMP,16,8.5,Throughput with common rules,"Mean throughput changes were −4.3% for RuntimeGuard, −0.2% for Tetragon and −8.0% for KubeArmor."
+RQ6-ATTR,"17, S1 p. 1","9.1, Table S1",GPU device attribution,18 device accesses were attributed to the Qwen runtime identity. All four requests completed and the report passed all 17 checks.
+RQ6-OBS,"11, S1 p. 1","Table 5, Table S1",Monitoring cost,"Across two blocks of 30 requests, mean execution time was 1.736 s with observation and 1.735 s without it. The mean difference was 0.9 ms (approximate 95% CI −109 to 111 ms)."
+RQ6-ACL,"11, S1 p. 1","Table 5, Section S2",CPU authorization control,OPA denied the reader request before authorization. No launch or key release followed.
+RQ6-ATTEST,"17, S1 p. 1","9.1, Table S2",Attested startup,Two of the six authorized requests met the launch requirements. The other four led to no start or key release. The two permitted starts produced 10 outputs each.
+RQ6-CHAIN,17–18,9.2,Report sequence,"The verifier checked 45 consecutive reports at 2 s intervals. T35 supported the key release, T42 was referenced by the result and T45 recorded revocation."
+RQ6-DEV,"17, S1 p. 1","9.1, Section S1",GPU device access,10/10 permitted opens succeeded and 10/10 prohibited opens returned EPERM. The verifier checked 69 reports for permitted Pods and 72 for prohibited Pods.
+RQ6-BIND,"18, S1 p. 2","9.2, Table S3",Session binding,"Eight sessions yielded 80 deliveries and 800 classifications. The verifier rejected 128/128 inconsistent requests. Of the 128 rejected requests, 80 failed multiple checks."
+RQ6-KEY,"18, S1 p. 2","Table 8, Section S4",Authorized inference,"100 keys, 1,000 classifications, 708 signed reports and 10/10 fourth keys granted."
+RQ6-REV,18,Table 8,Authorization revocation,"30 keys, 300 classifications, 530 signed reports and 10/10 fourth keys denied."
+RQ6-VIOL,"18–19, S1 p. 2","Table 8, Table S4",Network policy violation,"30 keys, 300 classifications, 575 signed reports and 10/10 fourth keys denied. T49 first reported the violation in session 1. T50 supported the key decision. T55 first recorded revocation in session 1. The verifier checked 555 reports live across ten sessions."
+RQ6-ABL,19,9.3,Offline reassessment,Without the compliance requirement the broker would have granted all ten requests. No keys were released during reassessment.
+RQ6-COST,"19, S1 p. 3","9.4, Table S5",Verification overhead,"The paired difference was 954.337 ms per batch for key release and 0.047 ms per document for classification. The differences per batch were 1486.662 ms for completion, 0.009 ms for key unwrap and decryption, and 0.487 ms for consumption."

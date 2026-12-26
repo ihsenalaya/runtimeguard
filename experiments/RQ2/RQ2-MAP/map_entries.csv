@@ -1,0 +1,5 @@
+observation,target,map_value
+before,ALLOW,1
+before,DENY,0
+after,ALLOW,1
+after,DENY,0

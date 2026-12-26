@@ -1,0 +1,11 @@
+trial,decision,oci_hook_held,application_executions
+1,bad_signature,1,0
+2,absent,1,0
+3,absent,1,0
+4,other_uid,1,0
+5,expired,1,0
+6,expired,1,0
+7,absent,1,0
+8,other_uid,1,0
+9,absent,1,0
+10,bad_signature,1,0

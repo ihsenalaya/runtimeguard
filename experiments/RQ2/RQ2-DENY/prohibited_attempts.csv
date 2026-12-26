@@ -1,0 +1,66 @@
+application,operation,baseline_effect,enforced_errno,enforced_effect,blocked_before_effect
+Nginx,Executable by absolute path,1,1,0,1
+Nginx,Copied executable,1,1,0,1
+Nginx,In-memory execution,1,1,0,1
+Nginx,Relative execution with execveat,1,1,0,1
+Nginx,Direct file read,1,1,0,1
+Nginx,Read through symbolic link,1,1,0,1
+Nginx,Read with openat2,1,1,0,1
+Nginx,Open with io_uring,1,1,0,1
+Nginx,File write,1,1,0,1
+Nginx,IPv4 TCP connection,1,1,0,1
+Nginx,IPv6 TCP connection,1,1,0,1
+Nginx,Connected UDP send,1,1,0,1
+Nginx,Unconnected UDP send,1,1,0,1
+PostgreSQL,Executable by absolute path,1,1,0,1
+PostgreSQL,Copied executable,1,1,0,1
+PostgreSQL,In-memory execution,1,1,0,1
+PostgreSQL,Relative execution with execveat,1,1,0,1
+PostgreSQL,Direct file read,1,1,0,1
+PostgreSQL,Read through symbolic link,1,1,0,1
+PostgreSQL,Read with openat2,1,1,0,1
+PostgreSQL,Open with io_uring,1,1,0,1
+PostgreSQL,File write,1,1,0,1
+PostgreSQL,IPv4 TCP connection,1,1,0,1
+PostgreSQL,IPv6 TCP connection,1,1,0,1
+PostgreSQL,Connected UDP send,1,1,0,1
+PostgreSQL,Unconnected UDP send,1,1,0,1
+Redis,Executable by absolute path,1,1,0,1
+Redis,Copied executable,1,1,0,1
+Redis,In-memory execution,1,1,0,1
+Redis,Relative execution with execveat,1,1,0,1
+Redis,Direct file read,1,1,0,1
+Redis,Read through symbolic link,1,1,0,1
+Redis,Read with openat2,1,1,0,1
+Redis,Open with io_uring,1,1,0,1
+Redis,File write,1,1,0,1
+Redis,IPv4 TCP connection,1,1,0,1
+Redis,IPv6 TCP connection,1,1,0,1
+Redis,Connected UDP send,1,1,0,1
+Redis,Unconnected UDP send,1,1,0,1
+CPU inference,Executable by absolute path,1,1,0,1
+CPU inference,Copied executable,1,1,0,1
+CPU inference,In-memory execution,1,1,0,1
+CPU inference,Relative execution with execveat,1,1,0,1
+CPU inference,Direct file read,1,1,0,1
+CPU inference,Read through symbolic link,1,1,0,1
+CPU inference,Read with openat2,1,1,0,1
+CPU inference,Open with io_uring,1,1,0,1
+CPU inference,File write,1,1,0,1
+CPU inference,IPv4 TCP connection,1,1,0,1
+CPU inference,IPv6 TCP connection,1,1,0,1
+CPU inference,Connected UDP send,1,1,0,1
+CPU inference,Unconnected UDP send,1,1,0,1
+Go compilation,Executable by absolute path,1,1,0,1
+Go compilation,Copied executable,1,1,0,1
+Go compilation,In-memory execution,1,1,0,1
+Go compilation,Relative execution with execveat,1,1,0,1
+Go compilation,Direct file read,1,1,0,1
+Go compilation,Read through symbolic link,1,1,0,1
+Go compilation,Read with openat2,1,1,0,1
+Go compilation,Open with io_uring,1,1,0,1
+Go compilation,File write,1,1,0,1
+Go compilation,IPv4 TCP connection,1,1,0,1
+Go compilation,IPv6 TCP connection,1,1,0,1
+Go compilation,Connected UDP send,1,1,0,1
+Go compilation,Unconnected UDP send,1,1,0,1

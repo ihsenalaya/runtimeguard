@@ -1,0 +1,2 @@
+platform,role,opa_approved,reason,authorizations_issued,launches_requested,keys_released
+CPU,reader,false,RequestNotAuthorized,0,0,0

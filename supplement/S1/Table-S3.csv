@@ -1,0 +1,17 @@
+domain,inconsistency,comparisons,rejected,multiple_checks_failed
+Platform,Missing key certification,8,8,0
+Platform,VM boot measurement mismatch,8,8,0
+Platform,Stale GPU evidence,8,8,0
+Session and workload,Session mismatch,8,8,8
+Session and workload,Authorization decision mismatch,8,8,8
+Session and workload,Policy mismatch,8,8,8
+Session and workload,Policy generation mismatch,8,8,8
+Session and workload,Pod UID mismatch,8,8,8
+Session and workload,Node mismatch,8,8,8
+Session and workload,Control group mismatch,8,8,8
+Session and workload,GPU allocation mismatch,8,8,8
+Request and report,Recipient mismatch,8,8,8
+Request and report,Challenge mismatch,8,8,8
+Request and report,Invalid report signature,8,8,0
+Request and report,Stale sequence,8,8,0
+Request and report,Batch mismatch,8,8,0

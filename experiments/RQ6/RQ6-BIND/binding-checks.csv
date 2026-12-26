@@ -1,0 +1,17 @@
+condition,requests_rechecked,rejected
+Missing key certification,8,8
+VM boot measurement mismatch,8,8
+Stale GPU evidence,8,8
+Session mismatch,8,8
+Authorization decision mismatch,8,8
+Policy mismatch,8,8
+Policy generation mismatch,8,8
+Pod UID mismatch,8,8
+Node mismatch,8,8
+Control group mismatch,8,8
+GPU allocation mismatch,8,8
+Recipient mismatch,8,8
+Challenge mismatch,8,8
+Invalid report signature,8,8
+Stale sequence,8,8
+Batch mismatch,8,8

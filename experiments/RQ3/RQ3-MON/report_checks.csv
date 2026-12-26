@@ -1,0 +1,3 @@
+monitor_state,wait_s,heartbeat_age_s,freshness_limit_s,heartbeat_fresh,signature_valid,verifier_accepted,monitor_id_same_as_stopped_report,hook_set_digest_same_as_stopped_report,epoch_changed_from_stopped_report
+stopped,60,65,45,0,1,0,1,1,0
+recovered,40,14,45,1,1,1,1,1,1

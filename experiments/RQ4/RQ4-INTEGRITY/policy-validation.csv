@@ -1,0 +1,11 @@
+condition,repetition,decision
+valid_D_correct_P,1,accepted
+valid_D_correct_P,2,accepted
+valid_D_correct_P,3,accepted
+valid_D_correct_P,4,accepted
+valid_D_correct_P,5,accepted
+valid_D_tampered_P,1,rejected
+valid_D_tampered_P,2,rejected
+valid_D_tampered_P,3,rejected
+valid_D_tampered_P,4,rejected
+valid_D_tampered_P,5,rejected
