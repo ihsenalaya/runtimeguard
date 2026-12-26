@@ -37,9 +37,11 @@ Join tables by `series`, `configuration` and `repetition`. Pod numbers start at 
 ## Measurement conventions
 
 - **RQ1-ACT** gives worker-local elapsed times from policy activation. The agent reply precedes execution. The hook's receipt of that reply has no separate timestamp.
+- **RQ3-LOAD** records kernel event ring buffer capacity in the `ring_buffer_bytes` column of [trials.csv](experiments/RQ3/RQ3-LOAD/trials.csv). All 30 trials used 1,048,576 bytes (1 MiB).
 - **RQ4-WINDOW** compares integer Unix seconds and accepts an age of 15 inclusive. Rejection starts at the recorded synchronization second plus 16. **RQ4-REPLAY** lists qualitative checks.
 - **RQ5-SCALE** averages deployment means with equal weights. Initial means use observed Ready times. The additional series marks the deployments used for the published mean. Memory columns refer to the operator and agent.
 - **RQ5-CONC** uses linear interpolation at index `(n − 1) × p` over sorted observations, starting at index zero. **RQ5-NET** and the network part of **RQ5-LSM** measure calls to a closed local TCP port.
+- **RQ6-ATTEST** summarizes the H100 policy for scenario 03 in [policy_details.csv](experiments/RQ6/RQ6-ATTEST/policy_details.csv). All six [snapshots](experiments/RQ6/RQ6-CHAIN/policy-snapshots.csv) refer to generation 2. Sum `rule_count` by `rule_type` to reproduce the active counts in [startup.csv](experiments/RQ6/RQ6-ATTEST/startup.csv). The 206 file rules cover 201 ordinary paths and five GPU device paths. Only device and network rules list individual targets.
 - **RQ6-CHAIN** and **RQ6-VIOL** use a two-second reporting period. RQ6-VIOL provides the signed message digests, public verification keys and signatures for each sequence.
 
 To verify file integrity, run `sha256sum -c SHA256SUMS` from the extracted dataset directory.

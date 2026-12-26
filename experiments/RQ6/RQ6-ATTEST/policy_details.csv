@@ -1,0 +1,9 @@
+scenario,policy_generation,rule_type,target_type,allowed_target,rule_count,default_action
+RQ6-ATTEST-03,2,execution,executable_path,,26,deny
+RQ6-ATTEST-03,2,file,ordinary_file_path,,201,deny
+RQ6-ATTEST-03,2,file,gpu_device_path,/dev/nvidia0,1,deny
+RQ6-ATTEST-03,2,file,gpu_device_path,/dev/nvidiactl,1,deny
+RQ6-ATTEST-03,2,file,gpu_device_path,/dev/nvidia-uvm,1,deny
+RQ6-ATTEST-03,2,file,gpu_device_path,/dev/nvidia-uvm-tools,1,deny
+RQ6-ATTEST-03,2,file,gpu_device_path,/dev/nvidia-modeset,1,deny
+RQ6-ATTEST-03,2,network,ipv4_cidr,127.0.0.1/32,1,deny
