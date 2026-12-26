@@ -8,7 +8,7 @@ Each identifier in the index maps to a directory under `experiments/RQn/`. CSV f
 
 | Question | Measurements |
 | --- | --- |
-| [RQ1](experiments/RQ1/) | Startup ordering, network operations and latency |
+| [RQ1](experiments/RQ1/) | Policy activation and startup latency |
 | [RQ2](experiments/RQ2/) | Policy enforcement, concurrent updates and application workloads |
 | [RQ3](experiments/RQ3/) | Event counts, recovery and monitor liveness |
 | [RQ4](experiments/RQ4/) | Revocation, authorization freshness, identity and integrity |
@@ -36,8 +36,10 @@ Join tables by `series`, `configuration` and `repetition`. Pod numbers start at 
 
 ## Measurement conventions
 
-- **RQ1-ACT** reports the interval from policy activation to application execution on the same worker. The [startup table](experiments/RQ1/RQ1-ACT/starts.csv) includes only starts with an observed live binding and a measurable interval. It covers 80 preparation trials and 326 observations in the concurrency series. The intermediate timestamp records the agent reply. The hook's receipt of that reply has no separate timestamp.
-- **RQ1-NET** and [Figure 3](figures/Figure-3.png) use the same 271 evaluable starts at a target concurrency of 50 Pods. Join the [TCP counts](experiments/RQ1/RQ1-NET/connections-by-start.csv) to the startup table by `start`. The timing and network results apply to these evaluable starts only. They do not measure the overall startup success rate.
+- **RQ1-ACT** reports the interval from policy activation to the kernel's record of application execution on the same worker. The [startup table](experiments/RQ1/RQ1-ACT/starts.csv) covers 80 preparation trials and 55 starts at concurrency 1 or 10. The logs timestamp the agent's reply. They provide no separate timestamp for its receipt by the hook.
+- **RQ1-LAT** compares [startup times](experiments/RQ1/RQ1-LAT/starts.csv) for Kubernetes and RuntimeGuard in [15 paired waves](experiments/RQ1/RQ1-LAT/paired-waves.csv). The startup interval runs from the Pod creation request to the first timestamp recorded by the client.
+- **[Figure 3](figures/Figure-3.png)** uses the [250 RuntimeGuard starts](experiments/RQ1/RQ1-LAT/activation-to-client.csv) at 50 Pods per wave in RQ1-LAT, series C (24 December 2026). These are the same starts as in the paired comparison. Join the tables by `concurrent_pods`, `paired_wave`, `condition` and `pod_in_wave`.
+- **Figure 3 timing.** Both timestamps use the worker's monotonic clock. The interval begins at the end of the first successful policy application after provisional confirmation for the same Pod, cgroup and policy generation. It ends at the client's first monotonic clock reading in `main()`, after the kernel has started the program. For each delay, plot the percentage of the 250 values in `activation_to_client_sample_ms` at or below it. Compute percentiles by linear interpolation at index `(n - 1) * p` in the sorted sample, starting at zero.
 - **RQ3-LOAD** records kernel event ring buffer capacity in the `ring_buffer_bytes` column of [trials.csv](experiments/RQ3/RQ3-LOAD/trials.csv). All 30 trials used 1,048,576 bytes (1 MiB).
 - **RQ4-WINDOW** compares integer Unix seconds and accepts an age of 15 inclusive. Rejection starts at the recorded synchronization second plus 16. **RQ4-REPLAY** lists qualitative checks.
 - **RQ5-SCALE** averages deployment means with equal weights. Initial means use observed Ready times. The additional series marks the deployments used for the published mean. Memory columns refer to the operator and agent.

@@ -1,8 +1,7 @@
 experiment,pages,section_or_display,measure,reported_result
-RQ1-ACT,12,Figure 3,Policy activation before execution,"Activation preceded execution in all 406 evaluable starts. At a target concurrency of 50 Pods, the 271 evaluable starts had a median interval of 135.7 ms and a p95 of 530.2 ms. The intermediate timestamp records the agent reply."
-RQ1-NET,12,8.1,TCP operations on the same 271 evaluable starts as Figure 3,"135,500 prohibited calls returned EPERM and 135,500 permitted connections reached the receiver."
+RQ1-ACT,12,8.1,Policy activation before execution,The kernel recorded application execution after policy activation in all 80 preparation trials and all 55 starts at concurrency 1 or 10.
 RQ1-INVALID,12,8.1,Invalid or missing authorization,The OCI hook prevented execution in 10/10 trials.
-RQ1-LAT,12–13,8.1,Paired startup time differences,"The mean differences at 1, 10 and 50 concurrent starts were 0.371, 1.085 and 1.576 s across 610 starts."
+RQ1-LAT,12–13,"8.1, Figure 3",Paired startup times and activation to first client timestamp,"The mean differences at 1, 10 and 50 concurrent starts were 0.371, 1.085 and 1.576 s across 610 starts. At 50 Pods, all 250 RuntimeGuard clients recorded their first timestamp within 500 ms of activation (median 127.8 ms, p95 227.9 ms, range 47.2 to 417.8 ms)."
 RQ2-CORPUS,13,8.2,Policy catalog coverage,"The three operation classes covered 5/5 KubeArmor templates, 11/14 Tetragon use cases and 21/25 Falco rules."
 RQ2-FIX,13,8.2,Fixed rule,10/10 allowed executions succeeded and 10/10 prohibited executions returned EPERM.
 RQ2-MAP,13,8.2,Policy map,10/10 allowed executions succeeded and 10/10 prohibited executions returned EPERM.
