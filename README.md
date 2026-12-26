@@ -36,7 +36,8 @@ Join tables by `series`, `configuration` and `repetition`. Pod numbers start at 
 
 ## Measurement conventions
 
-- **RQ1-ACT** gives worker-local elapsed times from policy activation. The agent reply precedes execution. The hook's receipt of that reply has no separate timestamp.
+- **RQ1-ACT** reports the interval from policy activation to application execution on the same worker. The [startup table](experiments/RQ1/RQ1-ACT/starts.csv) includes only starts with an observed live binding and a measurable interval. It covers 80 preparation trials and 326 observations in the concurrency series. The intermediate timestamp records the agent reply. The hook's receipt of that reply has no separate timestamp.
+- **RQ1-NET** and [Figure 3](figures/Figure-3.png) use the same 271 evaluable starts at a target concurrency of 50 Pods. Join the [TCP counts](experiments/RQ1/RQ1-NET/connections-by-start.csv) to the startup table by `start`. The timing and network results apply to these evaluable starts only. They do not measure the overall startup success rate.
 - **RQ3-LOAD** records kernel event ring buffer capacity in the `ring_buffer_bytes` column of [trials.csv](experiments/RQ3/RQ3-LOAD/trials.csv). All 30 trials used 1,048,576 bytes (1 MiB).
 - **RQ4-WINDOW** compares integer Unix seconds and accepts an age of 15 inclusive. Rejection starts at the recorded synchronization second plus 16. **RQ4-REPLAY** lists qualitative checks.
 - **RQ5-SCALE** averages deployment means with equal weights. Initial means use observed Ready times. The additional series marks the deployments used for the published mean. Memory columns refer to the operator and agent.
